@@ -1,6 +1,12 @@
 .Rproj.user
 .Rhistory
-.Rdata
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+Rplots.pdf
+tests/testthat/_problems/
+tests/testthat/testthat-problems.rds
 .httr-oauth
 .DS_Store
 .quarto

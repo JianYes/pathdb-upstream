@@ -10,4 +10,5 @@
 ^docs$
 ^pkgdown$
 ^\.github$
+^tools$
 ^cran-comments\.md$
